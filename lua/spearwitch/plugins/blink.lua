@@ -1,0 +1,46 @@
+local M = {}
+
+M.get_highlights = function(palette)
+  return {
+    BlinkCmpMenu = { fg = palette.fg, bg = palette.surface },
+    BlinkCmpMenuBorder = { fg = palette.border, bg = palette.surface },
+    BlinkCmpMenuSelection = { fg = palette.fg, bg = palette.bg_visual },
+    BlinkCmpLabel = { fg = palette.fg },
+    BlinkCmpLabelDeprecated = { fg = palette.bright_black, strikethrough = true },
+    BlinkCmpLabelMatch = { fg = palette.accent, bold = true },
+    BlinkCmpKind = { fg = palette.blue },
+    BlinkCmpKindClass = { fg = palette.yellow },
+    BlinkCmpKindColor = { fg = palette.green },
+    BlinkCmpKindConstant = { fg = palette.bright_yellow },
+    BlinkCmpKindConstructor = { fg = palette.yellow },
+    BlinkCmpKindEnum = { fg = palette.yellow },
+    BlinkCmpKindEnumMember = { fg = palette.bright_yellow },
+    BlinkCmpKindEvent = { fg = palette.magenta },
+    BlinkCmpKindField = { fg = palette.fg },
+    BlinkCmpKindFile = { fg = palette.blue },
+    BlinkCmpKindFolder = { fg = palette.blue },
+    BlinkCmpKindFunction = { fg = palette.blue },
+    BlinkCmpKindInterface = { fg = palette.yellow },
+    BlinkCmpKindKeyword = { fg = palette.magenta },
+    BlinkCmpKindMethod = { fg = palette.blue },
+    BlinkCmpKindModule = { fg = palette.yellow },
+    BlinkCmpKindOperator = { fg = palette.cyan },
+    BlinkCmpKindProperty = { fg = palette.fg },
+    BlinkCmpKindReference = { fg = palette.fg },
+    BlinkCmpKindSnippet = { fg = palette.green },
+    BlinkCmpKindStruct = { fg = palette.yellow },
+    BlinkCmpKindText = { fg = palette.fg },
+    BlinkCmpKindTypeParameter = { fg = palette.yellow },
+    BlinkCmpKindUnit = { fg = palette.bright_yellow },
+    BlinkCmpKindValue = { fg = palette.bright_yellow },
+    BlinkCmpKindVariable = { fg = palette.fg },
+    BlinkCmpSource = { fg = palette.bright_black },
+    BlinkCmpDoc = { fg = palette.fg, bg = palette.surface },
+    BlinkCmpDocBorder = { fg = palette.border, bg = palette.surface },
+    BlinkCmpGhostText = { fg = palette.bright_black },
+    BlinkCmpScrollBar = { bg = palette.bg_highlight },
+    BlinkCmpScrollBarThumb = { bg = palette.bright_black },
+  }
+end
+
+return M
